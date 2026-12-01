@@ -9,7 +9,7 @@ gem 'rails', '~> 8.1'
 
 # Drivers / server
 gem 'pg'
-gem 'puma', '~> 8.0'
+gem 'puma', '~> 8.1'
 
 # Asset pipeline
 gem 'propshaft'
